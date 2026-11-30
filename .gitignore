@@ -1,0 +1,8 @@
+attendance.db
+consents/
+photos/
+test_images/
+session_*.csv
+__pycache__/
+.venv/
+venv/
